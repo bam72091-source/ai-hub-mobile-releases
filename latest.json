@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.21.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.21.0/AI-Hub-Mobile-1.21.0.apk",
-  "sha256": "14fdc2a804937a987b61050e08024906fdb94e178105aafbe830901189c74a5d",
-  "size": 29204279,
+  "versionCode": 33,
+  "versionName": "1.22.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.0/AI-Hub-Mobile-1.22.0.apk",
+  "sha256": "0b30ac8ff991b2c4a3e4903810d06289d9de7770f26b7eaf0b478fe1d1ba93b5",
+  "size": 29217355,
   "minSdk": 29,
-  "notes": "Message timestamps, dismissible Home Hub banner, longer Inbox questions, and Settings stays open"
+  "notes": "Longer timeouts for long questions, a retry if an AI times out, and team mode falls back to the best draft instead of failing"
 }
