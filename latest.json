@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.19.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.19.0/AI-Hub-Mobile-1.19.0.apk",
-  "sha256": "67e2350fdd37761ecb66a9a3228fb6c278d55583759a31c5e60d189ad065423a",
-  "size": 29155955,
+  "versionCode": 31,
+  "versionName": "1.20.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.20.0/AI-Hub-Mobile-1.20.0.apk",
+  "sha256": "d854309781fd4af32a1cddae02e9d5ae37ecf5d6233e8f5f5667a36416288e31",
+  "size": 29165227,
   "minSdk": 29,
-  "notes": "Less sensitive health filter"
+  "notes": "Per-bot Inbox chats"
 }
