@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.17.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.17.0/AI-Hub-Mobile-1.17.0.apk",
-  "sha256": "3a8670bbf1ce34b416e3556b768203f55aac6b282e4b730183f1d49bcda6ee7a",
-  "size": 29039215,
+  "versionCode": 30,
+  "versionName": "1.19.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.19.0/AI-Hub-Mobile-1.19.0.apk",
+  "sha256": "67e2350fdd37761ecb66a9a3228fb6c278d55583759a31c5e60d189ad065423a",
+  "size": 29155955,
   "minSdk": 29,
-  "notes": "Bot-to-app Inbox: the Grok Bot can drop questions into a private repo; the app picks them up, routes them with the usual privacy rules, and notifies you."
+  "notes": "Less sensitive health filter"
 }
