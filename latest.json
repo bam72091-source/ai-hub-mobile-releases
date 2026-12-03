@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.20.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.20.0/AI-Hub-Mobile-1.20.0.apk",
-  "sha256": "d854309781fd4af32a1cddae02e9d5ae37ecf5d6233e8f5f5667a36416288e31",
-  "size": 29165227,
+  "versionCode": 32,
+  "versionName": "1.21.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.21.0/AI-Hub-Mobile-1.21.0.apk",
+  "sha256": "14fdc2a804937a987b61050e08024906fdb94e178105aafbe830901189c74a5d",
+  "size": 29204279,
   "minSdk": 29,
-  "notes": "Per-bot Inbox chats"
+  "notes": "Message timestamps, dismissible Home Hub banner, longer Inbox questions, and Settings stays open"
 }
