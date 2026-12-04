@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "1.22.2",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.2/AI-Hub-Mobile-1.22.2.apk",
-  "sha256": "c392da6c004d4f1a4ab1139191d8f30dc9e783f49bfabbfdadd5248779d8546c",
-  "size": 29248839,
+  "versionCode": 36,
+  "versionName": "1.23.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.23.0/AI-Hub-Mobile-1.23.0.apk",
+  "sha256": "eed4593ae6dccda5d34f18b951029dee6e4678e83dd6edc685779f865d16d908",
+  "size": 29366267,
   "minSdk": 29,
-  "notes": "Talking about banking features is no longer treated as personal money info. Real account details still stay with Jarvis."
+  "notes": "Unread dots, working\u2026 spinner, offline retry, Copy button, and selection auto-scroll."
 }
