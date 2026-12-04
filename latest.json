@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.22.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.0/AI-Hub-Mobile-1.22.0.apk",
-  "sha256": "0b30ac8ff991b2c4a3e4903810d06289d9de7770f26b7eaf0b478fe1d1ba93b5",
-  "size": 29217355,
+  "versionCode": 34,
+  "versionName": "1.22.1",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.1/AI-Hub-Mobile-1.22.1.apk",
+  "sha256": "b3b6756238372e9defed508b38298abf10d373d7a847f806c40b02a1c5508494",
+  "size": 29243587,
   "minSdk": 29,
-  "notes": "Longer timeouts for long questions, a retry if an AI times out, and team mode falls back to the best draft instead of failing"
+  "notes": "Picking Claude (or any one AI) no longer switches to another model if it's slow. You'll see when it's still thinking, and a clear error plus a button to ask Gemini if it actually fails."
 }
