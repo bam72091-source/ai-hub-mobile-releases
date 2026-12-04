@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.22.1",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.1/AI-Hub-Mobile-1.22.1.apk",
-  "sha256": "b3b6756238372e9defed508b38298abf10d373d7a847f806c40b02a1c5508494",
-  "size": 29243587,
+  "versionCode": 35,
+  "versionName": "1.22.2",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.22.2/AI-Hub-Mobile-1.22.2.apk",
+  "sha256": "c392da6c004d4f1a4ab1139191d8f30dc9e783f49bfabbfdadd5248779d8546c",
+  "size": 29248839,
   "minSdk": 29,
-  "notes": "Picking Claude (or any one AI) no longer switches to another model if it's slow. You'll see when it's still thinking, and a clear error plus a button to ask Gemini if it actually fails."
+  "notes": "Talking about banking features is no longer treated as personal money info. Real account details still stay with Jarvis."
 }
