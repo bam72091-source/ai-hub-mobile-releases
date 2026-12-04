@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.24.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.0/AI-Hub-Mobile-1.24.0.apk",
-  "sha256": "5839f98ea7e8b2d0072a43f147bc2730fdc70982b370d6dedd2e5b0566134f59",
-  "size": 29405267,
+  "versionCode": 39,
+  "versionName": "1.24.1",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.1/AI-Hub-Mobile-1.24.1.apk",
+  "sha256": "3363df517bbf4f56484d1f1a169ef8734dd6d28b65673f63faf8e6e27650acbe",
+  "size": 29407767,
   "minSdk": 29,
-  "notes": "Grok Phone Inbox questions go to Claude automatically. Optional Preferred model line, and a Settings toggle to turn auto-answer off."
+  "notes": "Grok Phone Inbox questions go to Claude automatically. Coding prompts are no longer held as personal just because the code mentions Contact, family, or VA. Optional Preferred model line, and a Settings toggle to turn auto-answer off."
 }
