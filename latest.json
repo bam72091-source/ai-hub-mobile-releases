@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "1.23.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.23.0/AI-Hub-Mobile-1.23.0.apk",
-  "sha256": "eed4593ae6dccda5d34f18b951029dee6e4678e83dd6edc685779f865d16d908",
-  "size": 29366267,
+  "versionCode": 37,
+  "versionName": "1.23.1",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.23.1/AI-Hub-Mobile-1.23.1.apk",
+  "sha256": "e76fd82b3536eb29727a787cd24ee3862c268bbd5fd9c52026b11ef8f8650444",
+  "size": 29395443,
   "minSdk": 29,
-  "notes": "Unread dots, working\u2026 spinner, offline retry, Copy button, and selection auto-scroll."
+  "notes": "Text highlighting scrolls the chat; new Select button"
 }
