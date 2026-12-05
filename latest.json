@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "1.24.3",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.3/AI-Hub-Mobile-1.24.3.apk",
-  "sha256": "2f11d4c97eff2dbb94bb67676cbe8c7d3bd3398c7a8dbbfd22b9672d5e1af834",
-  "size": 29443951,
+  "versionCode": 42,
+  "versionName": "1.24.4",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.4/AI-Hub-Mobile-1.24.4.apk",
+  "sha256": "7ec6406c2f1e7e11b2142941e6b449f6fa288731843980a0c9d59f97ac888256",
+  "size": 29464263,
   "minSdk": 29,
-  "notes": "In the Job Search chat, 'try again' now re-runs a live web search. Successful searches show a \ud83c\udf10 tag with the model name."
+  "notes": "Pull down in a chat to check the Inbox. Jump to bottom no longer covers the \ud83c\udf10 searched-by tag."
 }
