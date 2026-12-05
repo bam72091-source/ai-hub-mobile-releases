@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.24.1",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.1/AI-Hub-Mobile-1.24.1.apk",
-  "sha256": "3363df517bbf4f56484d1f1a169ef8734dd6d28b65673f63faf8e6e27650acbe",
-  "size": 29407767,
+  "versionCode": 40,
+  "versionName": "1.24.2",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.2/AI-Hub-Mobile-1.24.2.apk",
+  "sha256": "070f4c4e49c78395fc939f5abcff394f9eda13b97b20ed5915fe739eddcd031e",
+  "size": 29432991,
   "minSdk": 29,
-  "notes": "Grok Phone Inbox questions go to Claude automatically. Coding prompts are no longer held as personal just because the code mentions Contact, family, or VA. Optional Preferred model line, and a Settings toggle to turn auto-answer off."
+  "notes": "Job searches stay on Gemini (or Claude/Grok) with live web search. If search can't run, you get a Retry button instead of a model that can't browse."
 }
