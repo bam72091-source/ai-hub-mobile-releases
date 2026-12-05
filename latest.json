@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "1.24.2",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.2/AI-Hub-Mobile-1.24.2.apk",
-  "sha256": "070f4c4e49c78395fc939f5abcff394f9eda13b97b20ed5915fe739eddcd031e",
-  "size": 29432991,
+  "versionCode": 41,
+  "versionName": "1.24.3",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.3/AI-Hub-Mobile-1.24.3.apk",
+  "sha256": "2f11d4c97eff2dbb94bb67676cbe8c7d3bd3398c7a8dbbfd22b9672d5e1af834",
+  "size": 29443951,
   "minSdk": 29,
-  "notes": "Job searches stay on Gemini (or Claude/Grok) with live web search. If search can't run, you get a Retry button instead of a model that can't browse."
+  "notes": "In the Job Search chat, 'try again' now re-runs a live web search. Successful searches show a \ud83c\udf10 tag with the model name."
 }
