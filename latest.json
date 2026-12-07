@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "1.25.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.25.0/AI-Hub-Mobile-1.25.0.apk",
-  "sha256": "4b99686edf7d7a8c7335f5ea540e5981e062eff3ee2d4f4370ed9f4c7e655a21",
-  "size": 30698683,
+  "versionCode": 44,
+  "versionName": "1.25.1",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.25.1/AI-Hub-Mobile-1.25.1.apk",
+  "sha256": "49c6f010c2c203a93d6cf28beaae0a41a5398c705c42d69f3bc4f8fcd47a8ded",
+  "size": 29582755,
   "minSdk": 29,
-  "notes": "Bot questions run in the background; optional 2-min Fast check; Bots project; fixes stuck spinner, gray circle and duplicate questions."
+  "notes": "Fixes Job Search chat crash; answers retry and re-upload; Job Search now covers ClearanceJobs, USAJOBS and more with job-specific links only."
 }
