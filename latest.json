@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "1.24.4",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.24.4/AI-Hub-Mobile-1.24.4.apk",
-  "sha256": "7ec6406c2f1e7e11b2142941e6b449f6fa288731843980a0c9d59f97ac888256",
-  "size": 29464263,
+  "versionCode": 43,
+  "versionName": "1.25.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.25.0/AI-Hub-Mobile-1.25.0.apk",
+  "sha256": "4b99686edf7d7a8c7335f5ea540e5981e062eff3ee2d4f4370ed9f4c7e655a21",
+  "size": 30698683,
   "minSdk": 29,
-  "notes": "Pull down in a chat to check the Inbox. Jump to bottom no longer covers the \ud83c\udf10 searched-by tag."
+  "notes": "Bot questions run in the background; optional 2-min Fast check; Bots project; fixes stuck spinner, gray circle and duplicate questions."
 }
