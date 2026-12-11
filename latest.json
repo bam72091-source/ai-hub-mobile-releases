@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "1.26.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.26.0/AI-Hub-Mobile-1.26.0.apk",
-  "sha256": "f59d49a79be5e722d47258fa5071aa214e38a7b3e006cf4ac448244d1913877e",
-  "size": 29679167,
+  "versionCode": 46,
+  "versionName": "1.27.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.27.0/AI-Hub-Mobile-1.27.0.apk",
+  "sha256": "cb00f3e1b8ef0e9600481bcbb87326770b49c3348ccdd7e639157196ab6ec39e",
+  "size": 29684051,
   "minSdk": 29,
-  "notes": "Job link checking (\u2705/\u274c/\u2753, Hide unverified toggle); no candidate-experience notes in job answers."
+  "notes": "Inbox model/team fields (ChatGPT stays ChatGPT); Job Search chat drops ClearanceJobs/FlexJobs/LinkedIn."
 }
