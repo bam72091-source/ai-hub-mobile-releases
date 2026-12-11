@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "1.28.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.28.0/AI-Hub-Mobile-1.28.0.apk",
-  "sha256": "bc072fc947e992d53075e0dee7208d51fc0dbd2db2b9c347534191e0ae748234",
-  "size": 29833635,
+  "versionCode": 48,
+  "versionName": "1.29.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.29.0/AI-Hub-Mobile-1.29.0.apk",
+  "sha256": "aed4ec3fea25fdf70ead41fed8a4a55a492ebe2db7a015d77ad97da48df6fce2",
+  "size": 31160399,
   "minSdk": 29,
-  "notes": "Send diagnostics & chats to your bots in one tap, and bots get pinged automatically when Inbox answers finish."
+  "notes": "Grok and AI Hub bots now create each other automatically; Send diagnostics & chats saves full files to the Inbox repo and sends one ping."
 }
