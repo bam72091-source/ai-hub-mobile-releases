@@ -1,9 +1,9 @@
 {
-  "versionCode": 50,
-  "versionName": "1.31.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.31.0/AI-Hub-Mobile-1.31.0.apk",
-  "sha256": "9e912ed73129b171fe45a9b81c23651272fde2bd4db2bf25c3f1b18cb281b77e",
-  "size": 30056647,
+  "versionCode": 51,
+  "versionName": "1.32.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.32.0/AI-Hub-Mobile-1.32.0.apk",
+  "sha256": "70bbbd2d6d2df69347d2b74b697f6b9f4ff219a3fc6054ab60b6af83bfea06f2",
+  "size": 30056759,
   "minSdk": 29,
-  "notes": "Talk to AI Brain voice: the Command Center Talk tab can use your mic (push-to-talk / hands-free)."
+  "notes": "New '\ud83e\udde0 Talk to AI Brain' button in the Command tab opens the Talk chat directly."
 }
