@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
-  "versionName": "1.29.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.29.0/AI-Hub-Mobile-1.29.0.apk",
-  "sha256": "aed4ec3fea25fdf70ead41fed8a4a55a492ebe2db7a015d77ad97da48df6fce2",
-  "size": 31160399,
+  "versionCode": 49,
+  "versionName": "1.30.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.30.0/AI-Hub-Mobile-1.30.0.apk",
+  "sha256": "5099e0de7b495e9524a51a054dd7939cc558fd46853c626f69192a32b347d44a",
+  "size": 30053331,
   "minSdk": 29,
-  "notes": "Grok and AI Hub bots now create each other automatically; Send diagnostics & chats saves full files to the Inbox repo and sends one ping."
+  "notes": "New Command tab: live Command Center (Minecraft 3D viewer, approvals, failover, Offline Grok) with PC pills, auto failover between PCs, and pull-to-refresh."
 }
