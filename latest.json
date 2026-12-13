@@ -1,9 +1,9 @@
 {
-  "versionCode": 51,
-  "versionName": "1.32.0",
-  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.32.0/AI-Hub-Mobile-1.32.0.apk",
-  "sha256": "70bbbd2d6d2df69347d2b74b697f6b9f4ff219a3fc6054ab60b6af83bfea06f2",
-  "size": 30056759,
+  "versionCode": 53,
+  "versionName": "1.34.0",
+  "apkUrl": "https://github.com/bam72091-source/ai-hub-mobile-releases/releases/download/v1.34.0/AI-Hub-Mobile-1.34.0.apk",
+  "sha256": "f4dc33fb9b70f267588704ae9e00d6f2540acdcb2e378e9fa0cd6894d16507cc",
+  "size": 30060247,
   "minSdk": 29,
-  "notes": "New '\ud83e\udde0 Talk to AI Brain' button in the Command tab opens the Talk chat directly."
+  "notes": "New 'Theory Lab' button in Command opens the research council: theories with plain verdicts and a research-feed reader."
 }
